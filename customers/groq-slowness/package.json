@@ -1,0 +1,14 @@
+{
+  "name": "versionof-pushdown-repro",
+  "private": true,
+  "type": "module",
+  "description": "Repro for T-28333: correlated sanity::versionOf(^.id) is not pushed down to Elasticsearch",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "seed": "node --env-file=.env scripts/seed.mjs",
+    "check": "node --env-file=.env scripts/check.mjs",
+    "check:b": "node --env-file=.env scripts/check.mjs --include-b"
+  }
+}
